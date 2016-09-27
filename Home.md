@@ -1,0 +1,2 @@
+The first step is to put the news data into the folder data, and then preprocess the data with the following steps:
+![](https://github.com/dengnantianjie/UCL_MASTER_THESIS_NANTIANJIE_DENG_0831_new/blob/master/figures/pipeline.png)
